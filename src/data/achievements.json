@@ -1,0 +1,26 @@
+[
+  {
+    "title": "First Build",
+    "description": "Completed your first challenge",
+    "icon": "Rocket",
+    "unlocked": true
+  },
+  {
+    "title": "7 Day Streak",
+    "description": "Built for 7 days in a row",
+    "icon": "Flame",
+    "unlocked": true
+  },
+  {
+    "title": "10 Builds",
+    "description": "Completed 10 challenge days",
+    "icon": "Trophy",
+    "unlocked": true
+  },
+  {
+    "title": "30 Day Streak",
+    "description": "Build consistently for 30 days",
+    "icon": "Medal",
+    "unlocked": false
+  }
+]
