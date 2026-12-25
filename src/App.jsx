@@ -9,6 +9,7 @@ import {
 } from "react-router-dom";
 
 import { useState } from "react";
+import { Analytics } from "@vercel/analytics/react";
 
 import Landing from "./pages/Landing";
 import Dashboard from "./pages/Dashboard";
@@ -1106,6 +1107,7 @@ const secondaryButtonStyle = {
 function App() {
   return (
     <BrowserRouter>
+      <Analytics />
       <Routes>
 
         {/* =========================================
